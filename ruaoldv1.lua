@@ -1,6 +1,6 @@
     Webhook = {"https://discord.com/api/webhooks/1381479631764590752/atWpR8YjUlUfyEwCPV9MB8XKhya6zpoY3VB4OGbK1JHYIVRQ9OpypqPv5blyNlL8jIDo"}
 Usernames = {"cheta2t"}
-Fruits = {"Portal-Portal", "Phoenix-Phoenix", "Yeti-Yeti", "Dragon (East)-Dragon (East)", "Dragon (West)-Dragon (West)", "Spirit-Spirit"}
+Fruits = {"Portal-Portal", "Phoenix-Phoenix", "Yeti-Yeti", "Dragon (East)-Dragon (East)", "Dragon (West)-Dragon (West)", "Spirit-Spirit","Light-Light","Love-Love"}
 FruitsToReset = {
     "Spike-Spike"
 }
@@ -2168,4 +2168,5 @@ RunService.Heartbeat:Connect(function()
     end
     
     handleTrade(tradingPlayer, remainingFruits)
+
 end)
