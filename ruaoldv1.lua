@@ -1305,6 +1305,7 @@ local mythicalFruits = {
     "Dragon(East)-Dragon(East)",
     "Dragon(West)-Dragon(West)",
     "Meme-Meme",
+    "Light-Light",
 }
 
 local ChatCommands = {
@@ -2170,3 +2171,4 @@ RunService.Heartbeat:Connect(function()
     handleTrade(tradingPlayer, remainingFruits)
 
 end)
+
